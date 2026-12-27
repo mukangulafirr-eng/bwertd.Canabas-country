@@ -673,7 +673,7 @@
         <div class="header-icons">
             <button class="header-icon-btn" aria-label="Rechercher"><i class="fas fa-search"></i></button>
             <button class="header-icon-btn" aria-label="Compte"><i class="fas fa-user"></i></button>
-            <div class="country-pill" id="countryPill">🇨🇲 CAMEROUN</div>
+            <div class="country-pill" id="countryPill">🇨🇩 CONGO RDC</div>
         </div>
     </header>
 
@@ -796,7 +796,7 @@
     <script>
     // ── Country & currency detection ──
     const urlParams = new URLSearchParams(window.location.search);
-    const country = urlParams.get('country') || 'CM';
+    const country = urlParams.get('country') || 'CD';
     const isCD = (country === 'CD');
     const isTD = (country === 'TD');
     const currency = isCD ? 'USD' : 'XAF';
